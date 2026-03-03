@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="">
+  <meta name="Keywords" content="">
+  <meta name="Description" content="">
+  <title>Document</title>
+ </head>
+ <body>
+ 
+ <script>
+  window.kakaoAsyncInit = function() {
+    Kakao.Channel.createChatButton({
+      container: '#kakao-talk-channel-chat-button',
+    });
+  };
+
+  (function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = 'https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.channel.min.js';
+    js.integrity = 'sha384-8oNFBbAHWVovcMLgR+mLbxqwoucixezSAzniBcjnEoumhfIbMIg4DrVsoiPEtlnt';
+    js.crossOrigin = 'anonymous';
+    fjs.parentNode.insertBefore(js, fjs);
+  })(document, 'script', 'kakao-js-sdk');
+</script>
+
+<div
+  id="kakao-talk-channel-chat-button"
+  data-channel-public-id="_kExnxan"
+  data-title="consult"		// 버튼 제목으로 버튼 속 안내글이 '톡상담'은 data-title="consult", '톡문의'는 data-title="question"
+  data-size="small"			// 버튼 크기 data-size="small" data-size="large" 중 선택
+  data-color="yellow"		// 버튼 색상 카톡 말풍선이 노란색은 data-color="yellow", 모노는 data-color="mono"
+  data-shape="pc"			// 만약 환경이 모바일이면 data-shape="mobile"
+  data-support-multiple-densities="true"
+></div>
+  
+ </body>
+</html>
+
+

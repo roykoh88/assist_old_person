@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- HTML5 문서 타입 선언 -->
+<html lang="ko">
+<!-- 문서 언어: 한국어 -->
+<head>
+    <!-- 문서 메타 정보 및 스타일시트 -->
+    <meta charset="UTF-8">
+    <!-- 문자 인코딩: UTF-8 (한글 지원) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 반응형 디자인: 모바일 화면에 맞게 자동 조정 -->
+    <title>요양등급 테스트</title>
+    <!-- pretendard 웹폰트 적용 -->
+	<link rel="stylesheet" href="/xe/font/pretendard.css">
+    <!-- 브라우저 탭에 표시되는 페이지 제목 -->
+    <link rel="stylesheet" href="index.css">
+    <!-- 외부 CSS 파일 연결 -->
+</head>
+<body>
+    <!-- 페이지 본문 시작 -->
+    <div class="container">
+        <!-- 메인 컨테이너: 전체 콘텐츠를 감싸는 래퍼 -->
+        
+        <!-- 헤더 영역: 페이지 제목 및 부제목 -->
+        <header class="header">
+            <h1 class="main-title">요양등급 테스트</h1>
+            <!-- 메인 제목 -->
+            <p class="subtitle">부모님의 요양등급이 궁금하다면? 지금 바로 확인하세요!</p>
+            <!-- 부제목: 테스트 안내 문구 -->
+        </header>
+
+        
+        <!-- 메인 카드: 중앙 콘텐츠 영역 -->
+        <div class="main-card">
+            <!-- 콘텐츠 래퍼: 2열 그리드 레이아웃 -->
+            <div class="content-wrapper">
+                
+                <!-- 왼쪽 컬럼: 이미지 영역 -->
+                <div class="left-column">
+                    <!-- 이미지 컨테이너: 배경 이미지가 표시되는 영역 -->
+                    <div class="image-container">
+                        <!-- 이미지 오버레이: 이미지 위에 표시되는 요소 영역 (현재 비어있음) -->
+                        <div class="image-overlay">
+                            
+                        </div>
+                        <!-- 이미지 플레이스홀더: 실제 배경 이미지가 표시되는 영역 -->
+                        <div class="image-placeholder" style="background-image: url('test_middle01.png'); background-size: 100%; background-position: center; background-repeat: no-repeat;">
+                        </div>
+                    </div>
+                    <!-- 설명 텍스트: 이미지 아래 안내 문구 -->
+                    <p class="description-text">총 5개 항목에 체크하시면 예상등급을 확인할 수 있습니다</p>
+                </div>
+
+                
+                <!-- 오른쪽 컬럼: 카테고리 리스트 영역 -->
+                <div class="right-column">
+                    <!-- 카테고리 리스트: 5개 테스트 항목 목록 -->
+                    <div class="category-list">
+                        <!-- 카테고리 아이템 1: 신체기능 -->
+                        <div class="category-item">
+                            <div class="category-icon icon-physical">💪</div>
+                            <!-- 카테고리 아이콘: 신체기능 이모지 -->
+                            <div class="category-content">
+                                <!-- 카테고리 내용: 제목 및 설명 -->
+                                <h3>신체기능</h3>
+                                <!-- 카테고리 제목 -->
+                                <p>일상생활 가능 여부 확인</p>
+                                <!-- 카테고리 설명 -->
+                            </div>
+                        </div>
+                        <!-- 카테고리 아이템 2: 인지기능 -->
+                        <div class="category-item">
+                            <div class="category-icon icon-cognitive">💡</div>
+                            <!-- 카테고리 아이콘: 인지기능 이모지 -->
+                            <div class="category-content">
+                                <h3>인지기능</h3>
+                                <p>일상생활 상황 판단 여부 확인</p>
+                            </div>
+                        </div>
+                        <!-- 카테고리 아이템 3: 행동변화 -->
+                        <div class="category-item">
+                            <div class="category-icon icon-behavior">👟</div>
+                            <!-- 카테고리 아이콘: 행동변화 이모지 -->
+                            <div class="category-content">
+                                <h3>행동변화</h3>
+                                <p>행동 변화 여부 확인</p>
+                            </div>
+                        </div>
+                        <!-- 카테고리 아이템 4: 간호처치 -->
+                        <div class="category-item">
+                            <div class="category-icon icon-care">🏥</div>
+                            <!-- 카테고리 아이콘: 간호처치 이모지 -->
+                            <div class="category-content">
+                                <h3>간호처치</h3>
+                                <p>요양 필요 및 간호처치 여부 확인</p>
+                            </div>
+                        </div>
+                        <!-- 카테고리 아이템 5: 재활 -->
+                        <div class="category-item">
+                            <div class="category-icon icon-rehab">♿</div>
+                            <!-- 카테고리 아이콘: 재활 이모지 -->
+                            <div class="category-content">
+                                <h3>재활</h3>
+                                <p>신체 움직임 여부 확인</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- 면책조항 영역: 테스트 안내 및 면책 문구 -->
+        <div class="disclaimer">
+            <p>건강보험공단의 장기요양 등급 판정기준을 근거로 한 모의 테스트입니다.<br>실제 등급 판정은 방문 면담 조사와 의사 소견서 등을 기반으로 엄격하게 본 내용을 판단하므로 결과에 차이가 날 수 있습니다.</p>
+            <!-- 면책조항 텍스트: 테스트의 한계 및 면책 안내 -->
+        </div>
+
+        
+        <!-- 네비게이션 영역: 하단 버튼 컨테이너 -->
+        <div class="navigation">
+            <!-- 뒤로 가기 버튼: 이전 페이지로 이동 -->
+            <button class="btn-back" onclick="history.back()">뒤로 가기</button>
+            <!-- 테스트 시작 버튼: test06.html 페이지로 이동 -->
+            <button class="btn-start" onclick="window.location.href='test06.html'">테스트 시작하기</button>
+        </div>
+    </div>
+    <!-- 메인 컨테이너 종료 -->
+</body>
+<!-- 페이지 본문 종료 -->
+</html>
+<!-- HTML 문서 종료 -->
+

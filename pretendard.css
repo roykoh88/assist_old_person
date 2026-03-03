@@ -1,0 +1,82 @@
+/*
+Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
+https://github.com/orioncactus/pretendard
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+*/
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard Black'), url(../../xe/font/woff2/Pretendard-Black.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-Black.woff) format('woff');
+	font-weight: 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard ExtraBold'), url(../../xe/font/woff2/Pretendard-ExtraBold.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-ExtraBold.woff) format('woff');
+	font-weight: 800;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard Bold'), url(../../xe/font/woff2/Pretendard-Bold.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-Bold.woff) format('woff');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard SemiBold'), url(../../xe/font/woff2/Pretendard-SemiBold.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-SemiBold.woff) format('woff');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard Medium'), url(../../xe/font/woff2/Pretendard-Medium.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-Medium.woff) format('woff');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard Regular'), url(../../xe/font/woff2/Pretendard-Regular.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-Regular.woff) format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard Light'), url(../../xe/font/woff2/Pretendard-Light.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-Light.woff) format('woff');
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard ExtraLight'), url(../../xe/font/woff2/Pretendard-ExtraLight.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-ExtraLight.woff) format('woff');
+	font-weight: 200;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Pretendard';
+	src: local('Pretendard Thin'), url(../../xe/font/woff2/Pretendard-Thin.woff2) format('woff2'), url(../../xe/font/woff/Pretendard-Thin.woff) format('woff');
+	font-weight: 100;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* 위의 내용은 등급테스트인 grade/test/ 에 적용되는 내용이므로 만약 다른 경로 또는 ckeditor에서 프리텐다드(Pretendard) 폰트를 굵기별로 적용하려면 /xe/font/ 경로에 있는 pretendard.css 내용을 참조할 것 */
